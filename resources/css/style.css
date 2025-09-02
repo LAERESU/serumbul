@@ -1,0 +1,145 @@
+/* Reset */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: sans-serif;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #EAF6FF;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Swiper Slider */
+.swiper {
+    width: 100%;
+    height: 100vh; /* Full layar */
+    position: relative; /* supaya tombol profil bisa di-absolute */
+}
+
+.swiper-slide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.swiper-slide img {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+}
+
+/* Tombol Profil */
+.profile-btn {
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 12px 28px;
+    background: #b8e0e6;
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: bold;
+    z-index: 10;
+    transition: background 0.3s;
+}
+
+.profile-btn:hover {
+    background: #1b565e;
+}
+
+/* Section Berita */
+.berita-section {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.berita-section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2rem;
+    color: #222;
+}
+
+/* Item Berita */
+.berita-item {
+    display: flex;
+    background: #fff;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    padding: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease;
+    color: inherit;
+    text-decoration: none; /* hilangkan underline */
+}
+
+.berita-item:hover {
+    transform: translateY(-5px);
+}
+
+
+.berita-item img {
+    width: 250px;
+    height: 160px;
+    border-radius: 10px;
+    object-fit: cover;
+    margin-right: 20px;
+}
+
+.berita-content {
+    flex: 1;
+}
+
+.berita-content h3 {
+    margin: 0;
+    font-size: 1.3rem;
+    color: #333;
+}
+
+.berita-content .tahun {
+    display: inline-block;
+    margin: 8px 0;
+    font-size: 0.9rem;
+    color: #888;
+}
+
+.berita-content p {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #555;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #B0E0E6;
+    color: #333;
+    font-weight: bold;
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+    .berita-item {
+        flex-direction: column;
+        text-align: center;
+    }
+    .berita-item img {
+        margin: 0 0 15px 0;
+        width: 100%;
+        height: auto;
+    }
+
+    .profile-btn {
+        top: 15px;
+        padding: 10px 20px;
+        font-size: 1rem;
+    }
+}

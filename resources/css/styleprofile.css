@@ -1,0 +1,362 @@
+/* Global */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #EAF6FF;
+    color: #333;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Header - Sticky */
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    background-color: #87CEFA;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    height: 50px;
+    width: auto;
+}
+
+.logo h1 {
+    font-size: 1.6rem;
+    color: #fff;
+}
+
+.menu ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.menu ul li a {
+    font-weight: bold;
+    color: #fff;
+    transition: color 0.3s;
+}
+
+.menu ul li a:hover {
+    color: #002F4B;
+}
+
+/* Section Umum */
+.profil-section,
+.kelembagaan-section,
+.data-desa-section,
+.galeri-section,
+.kontak-section {
+    padding: 60px 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h2 {
+    font-size: 2rem;
+    color: #2E8BC0;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Profil */
+.profil-card {
+    display: flex;
+    overflow-x: auto;
+    gap: 20px;
+    padding: 10px 0;
+    scroll-behavior: smooth;
+}
+
+.profil-item {
+    flex: 0 0 250px;
+    min-width: 250px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+}
+
+.profil-item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.profil-item h3 {
+    font-size: 1.1rem;
+    color: #0077b6;
+}
+
+.profil-card::-webkit-scrollbar {
+    height: 8px;
+}
+
+.profil-card::-webkit-scrollbar-thumb {
+    background-color: #89cfff;
+    border-radius: 4px;
+}
+
+/* Sejarah, Potensi, Visi Misi */
+.sejarah,
+.potensi,
+.visi-misi {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    margin-top: 30px;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.08);
+}
+
+.visi-misi li{
+    list-style: decimal;
+    list-style-position: inside;
+}
+
+/* Kelembagaan */
+.kelembagaan-section {
+    text-align: center;
+}
+
+.kelembagaan-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 kolom per baris */
+    gap: 30px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 20px auto 0;
+}
+
+.kelembagaan-item {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: left;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease;
+}
+
+.kelembagaan-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.kelembagaan-item h3 {
+    color: #2E8BC0;
+    margin-bottom: 10px;
+}
+
+.kelembagaan-item p {
+    color: #444;
+    margin: 5px 0;
+}
+
+/* Responsif */
+@media (max-width: 992px) {
+    .kelembagaan-list {
+        grid-template-columns: repeat(2, 1fr); /* Tablet: 2 kolom */
+    }
+}
+
+@media (max-width: 600px) {
+    .kelembagaan-list {
+        grid-template-columns: 1fr; /* HP: 1 kolom */
+    }
+}
+
+/* Data Desa */
+.box-data {
+    display: flex;
+    overflow-x: auto;
+    gap: 20px;
+    scroll-behavior: smooth;
+}
+
+.data-item {
+    flex: 0 0 300px;
+    min-width: 250px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    margin-top: 10px;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+}
+
+.data-item h3 {
+    color: #2E8BC0;
+    margin-bottom: 10px;
+}
+
+.data-item a {
+    display: inline-block;
+    margin-bottom: 10px;
+    color: #00b0b6;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* Galeri */
+.activity-card {
+    display: flex;
+    overflow-x: auto;
+    gap: 20px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+}
+
+.activity-item {
+    flex: 0 0 250px; /* semua card fix 250px */
+    width: 250px;
+    height: 350px; /* tinggi seragam */
+    background-color: #fff;
+    padding: 15px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    overflow: hidden; /* cegah isi keluar */
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efek hover ngambang */
+.activity-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+}
+
+.activity-item img {
+    width: 100%;
+    height: 180px; /* fix tinggi gambar */
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    transition: transform 0.3s ease;
+}
+
+/* Gambar ikut zoom dikit saat hover */
+.activity-item:hover img {
+    transform: scale(1.05);
+}
+
+.activity-item p {
+    font-size: 0.9rem;
+    margin: 4px 0;
+    line-height: 1.3;
+    color: #333;
+
+    display: -webkit-box;
+    -webkit-line-clamp: 2; /* maksimal 2 baris */
+    line-clamp: 2; /* standard property for compatibility */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+
+
+/* Kontak */
+.kontak-section ul {
+    list-style: none;
+    padding-left: 0;
+    text-align: center;
+}
+
+.kontak-section li {
+    margin: 10px 0;
+}
+
+.kontak-section{
+    background-color: #B0E0E6;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #B0E0E6;
+    color: #333;
+    font-weight: bold;
+}
+
+/* Scroll Customization */
+.scrollable {
+    display: flex;
+    overflow-x: auto;
+    gap: 20px;
+    scroll-behavior: smooth;
+    padding-bottom: 10px;
+}
+
+.scrollable::-webkit-scrollbar {
+    height: 8px;
+}
+
+.scrollable::-webkit-scrollbar-thumb {
+    background-color: #89cfff;
+    border-radius: 4px;
+}
+
+.scroll-horizontal::-webkit-scrollbar {
+    height: 8px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .menu ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .profil-card {
+        flex-direction: column;
+    }
+
+    .data-item,
+    .activity-item {
+        min-width: 220px;
+        max-width: 250px;
+    }
+
+    .kelembagaan-list {
+        grid-template-columns: 1fr;
+        height: auto;
+    }
+}
